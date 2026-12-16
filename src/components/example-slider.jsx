@@ -33,7 +33,7 @@ export function ExampleSlider() {
       className="mt-[clamp(3.5rem,9vw,6rem)]"
     >
       <div className="mb-5 flex items-end justify-between gap-4">
-        <div>
+        <div className="min-w-0">
           <Eyebrow>Example input</Eyebrow>
           <h2
             id="example-title"
@@ -43,10 +43,10 @@ export function ExampleSlider() {
           </h2>
         </div>
 
-        <div className="flex items-center gap-3">
+        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
           <span
             aria-live="polite"
-            className="mr-1 text-sm tabular-nums text-[#8a6f5a]"
+            className="mr-1 whitespace-nowrap text-sm tabular-nums text-[#8a6f5a]"
           >
             {current + 1} / {images.length}
           </span>
