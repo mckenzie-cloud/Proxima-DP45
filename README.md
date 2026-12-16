@@ -1,7 +1,6 @@
 # Proxima
 
-Adaptive-stepsize ODE solver (Dormand–Prince 5(4)).
-Bun · Vite · React 19 · TanStack (Router, Query, Table) · Tailwind v4 · shadcn/ui · Vercel
+An Adaptive-stepsize ODE solver (Dormand–Prince 5(4))
 
 ## Setup
 
@@ -25,16 +24,6 @@ Copy your existing assets into `public/`:
 ```bash
 bunx shadcn@latest add tooltip
 ```
-
-## Deploy to Vercel
-
-Push to GitHub and import the repo in Vercel (it detects Bun from `bun.lock`), or:
-
-```bash
-bunx vercel
-```
-
-`vercel.json` sets the Bun install/build commands and a SPA rewrite so `/solve` works on refresh.
 
 ## Layout
 
